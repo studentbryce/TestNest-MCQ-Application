@@ -10,6 +10,9 @@ import Dashboard from './components/Dashboard'
 import StudentDashboard from './components/StudentDashboard'
 import './App.css'
 
+console.log('Supabase URL:', import.meta.env.VITE_SUPABASE_URL)
+console.log('Supabase key present:', !!import.meta.env.VITE_SUPABASE_KEY)
+
 function App() {
   const [currentPage, setCurrentPage] = useState('home')
   const [user, setUser] = useState(null)
